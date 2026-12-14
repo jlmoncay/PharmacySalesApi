@@ -173,6 +173,6 @@ No pending functionality. All requirements described in the exercise are impleme
 
 ## AI assistance
 
-AI tools were used as development support during the exercise, mainly for discussing architectural alternatives, reviewing implementation decisions, generating initial code suggestions, and reviewing tests and documentation.
+ChatGPT (OpenAI) was used as development support during the exercise, mainly for discussing architectural alternatives, reviewing implementation decisions, generating initial code suggestions, and reviewing tests and documentation.
 
 All final technical decisions, implementation choices and validation of the resulting behavior were reviewed and performed by the candidate.
